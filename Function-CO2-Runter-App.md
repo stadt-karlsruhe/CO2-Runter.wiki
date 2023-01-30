@@ -6,10 +6,10 @@
 > * create
 > * delete
 > * share
-> * QR code
-> * Join link
-> * Dashboardlink
-> * Joining code
+> > * QR code
+> > * Join link
+> > * Dashboardlink
+> > * Joining code
 * Reset Password
 * Change Username
 * Change email

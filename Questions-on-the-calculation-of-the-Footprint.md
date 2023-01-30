@@ -53,7 +53,7 @@ Form of nutrition
 * mixed diet
 * meat-emphasized diet
 
-## Detailed:
+### Detailed:
 
 Form of nutrition
 * vegan

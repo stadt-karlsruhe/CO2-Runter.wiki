@@ -9,7 +9,7 @@
 > > * QR code
 > > * Join link
 > > * Dashboardlink
-> > * Accession code
+> > * Joining code
 * Reset Password
 * Change Username
 * Change email

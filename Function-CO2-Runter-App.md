@@ -1,71 +1,49 @@
-## Nutzerkonto:
+# User account:
 
-* Registrieren
-
-* Log In/ Log out
-
-* Gruppe
-
-> * erstellen
-
-> * löschen
-
-> * teilen
-
->> * QR-Code
-
->> * Beitrittslink
-
->> * Dashboardlink
-
->> * Beitrittscode
-
-* Passwort zurücksetzen
-
-* Username ändern
-
-* E-Mail ändern
-
-* Konto löschen
-
-> * automatische Löschung der Gruppe
-
-* Überblick über eigene Gruppe (Admin)
+* Register
+* Log in/ Log out
+* Group
+> * create
+> * delete
+> * share
+> * QR code
+> * Join link
+> * Dashboardlink
+> * Accession code
+* Reset Password
+* Change Username
+* Change email
+* Delete account
+> * automatic deletion of group
+* overview of own group (admin)
 
  
 
-CO2-Fußabdruck:
+# CO2 footprint:
 
-* Schnellcheck/ Detaillierter Check 
+* Quick check/ Detailed check 
+> * send without data
+> * send with data
+> > * to district
+> > * to groups
+> > * to both
+> * download result/ send by mail
 
-> * ohne Daten senden
 
-> * mit Daten senden
+# secondary functions:
 
-> * an Stadtteil
-
->> *  an Gruppen
-
->> * an beides
-
-> * Ergebnis herunterladen/ per Mail senden
-
- 
-
-## Nebenfunktionen:
-
-* Wechsel auf Dashboard
-
-* Zusatzinformationen
-
-> * Verlinkung auf Stadt Karlsruhe/ Ok Lab
-
-> * Informationsseite über CO2 Runter App/Dashboard
+* Switch to dashboard
+* Additional information
+> * Link to city of Karlsruhe/ Ok Lab
+> * Information page about CO2 Down App/Dashboard
 
  
 
-## Rechtliches:
+# Legal regulations:
 
-* Impressum
+* Imprint
+* Privacy policy
 
-* Datenschutz
+ 
+
+ 

@@ -1,115 +1,69 @@
-## Nutzerkonto:
+# User account:
 
-* Registrieren
+* Register
+* Log in/ Log out
+* Group
+> * create
+> * delete
+> * share
+> > * QR code
+> > * Join link
+> > * Dashboardlink
+> > * Accession code
+* Reset Password
+* Change Username
+* Change email
+* Delete account
+> * automatic deletion of group
+* overview of own group (admin)
 
-* Log In/ Log out
 
-* Gruppe
+# District Dashboard:
 
-> * erstellen
-
-> * löschen
-
-> * teilen
-
-> * QR-Code
-
-> * Beitrittslink
-
-> * Dashboardlink
-
-> * Beitrittscode
-
-* Passwort zurücksetzen
-
-* Username ändern
-
-* E-Mail ändern
-
-* Konto löschen
-
-> * automatische Löschung der Gruppe
-
-* Überblick über eigene Gruppe (Admin)
-
- 
-
-## Stadtteil Dashboard:
-
-* Karlsruhe Karte
-
-> * Auswahl Kategorien
-
-> * Farblicher Vergleich
-
-> * Detail pro Stadtteil per klick
-
-* Barcharts CO2 Bilanz
-
-> * Vergleich mit Kategorien Wahl:
-
->> * Deutschland 
-
->> * Karlsruhe (geschätzter)
-
->> * Stadtteil auswählen
-
->> * CO2 Runter App durchschnitt
-
-* Beteiligung (Gesamt + nach Stadtteil)
-
-> * Auch nach Karlsruhe Karte
-
-> * Balkendiagramm
-
-* Entwicklung + Ziele
-
-> * Vergleich:
-
->> * der letzten Jahre 
-
->> * Ziele der Politik und Wissenschaft (Pariser Ziele)
+* Karlsruhe map
+> * Selection of categories
+> * Color comparison
+> * Detail per district by click
+* Bar charts CO2 balance
+> * Comparison with categories choice:
+> > * Germany 
+> > * Karlsruhe (estimated)
+> > * Select district
+> > * CO2 Down App average
+* Participation (total + by district)
+> * Also by Karlsruhe map
+> * Bar chart
+* Development + Goals
+> * Comparison:
+> > * of the last years 
+> > * Policy and science goals (Paris goals)
 
  
 
-## Gruppen Dashboards:
+# Group Dashboards:
 
-* Barcharts CO2 Bilanz
-
-> * Vergleich mit Kategorien Wahl:
-
->> * Deutschland 
-
->> * Karlsruhe (geschätzter)
-
->> * Stadtteil auswählen
-
->> * CO2 Runter App durchschnitt
-
->> * pro Gruppe wo ich Mitglied bin
-
-* Beteiligung 
-
-> * pro Gruppe wo ich Mitglied bin
+* Bar charts CO2 balance
+> * Comparison with categories Election:
+> > * Germany 
+> > * Karlsruhe (estimated)
+> > * Select district
+> > * CO2 Down App average
+> > * per group where I am a member
+* Participation 
+> * per group where I am member
 
  
 
- 
+# Secondary functions:
 
-## Nebenfunktionen:
-
-* Wechsel zur App
-
-* Zusatzinformationen
-
-> * Verlinkung auf Stadt Karlsruhe/ Ok Lab
-
-> * Informationsseite über CO2 Runter App/Dashboard
+* Switch to app
+* Additional information
+> * link to city of Karlsruhe/ Ok Lab
+> * Information page about CO2 Down App/Dashboard
 
  
 
-## Rechtliches:
+# Legal regulations:
 
-* Impressum
-
-* Datenschutz
+* Imprint
+* Privacy policy

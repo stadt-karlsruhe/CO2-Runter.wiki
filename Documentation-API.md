@@ -4,7 +4,7 @@
 
 * **URL**
 
-  <_The URL Structure (path only, no root url)_>
+  /login
 
 * **Method:**
   
